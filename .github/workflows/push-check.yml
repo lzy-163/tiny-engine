@@ -9,15 +9,15 @@ on:
 jobs:
   push-check:
     runs-on: ubuntu-latest  # windows-latest || macos-latest
-    
+
     steps:
     - uses: actions/checkout@v4
     - uses: actions/setup-node@v4
       with:
         node-version: 18
-        
+
     - name: Install pnpm
-      run: npm i -g pnpm
+      run: npm i -g pnpm@9
 
     - name: Install dependencies
       run: pnpm i
